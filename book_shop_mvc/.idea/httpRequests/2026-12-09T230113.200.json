@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "title": "Dune: Hành tin cát",
+    "author": "Frank",
+    "description": "Một thiên tiểu thuyết",
+    "genre": "Khoa học viễn tưởng",
+    "publisher": "NXB Già",
+    "publicationYear": null,
+    "pageCount": null,
+    "price": 100000.0,
+    "discountPercent": 20.0,
+    "stockQuantity": 10,
+    "category": "Sach"
+  },
+  {
+    "id": 2,
+    "title": "Dune: Hành tin cát 1",
+    "author": "Frank",
+    "description": "Một thiên tiểu thuyết",
+    "genre": "Khoa học viễn tưởng",
+    "publisher": "NXB Già",
+    "publicationYear": null,
+    "pageCount": null,
+    "price": 100000.0,
+    "discountPercent": 20.0,
+    "stockQuantity": 10,
+    "category": "Sach 1"
+  },
+  {
+    "id": 3,
+    "title": "Dune: Hành tin cát 2",
+    "author": "Frank",
+    "description": "Một thiên tiểu thuyết",
+    "genre": "Khoa học viễn tưởng",
+    "publisher": "NXB Già",
+    "publicationYear": null,
+    "pageCount": null,
+    "price": 100000.0,
+    "discountPercent": 20.0,
+    "stockQuantity": 10,
+    "category": "Sach 2"
+  },
+  {
+    "id": 4,
+    "title": "Dune: Hành tin cát 3",
+    "author": "Frank",
+    "description": "Một thiên tiểu thuyết",
+    "genre": "Khoa học viễn tưởng",
+    "publisher": "NXB Già",
+    "publicationYear": null,
+    "pageCount": null,
+    "price": 100000.0,
+    "discountPercent": 20.0,
+    "stockQuantity": 10,
+    "category": "Sach 3"
+  }
+]
